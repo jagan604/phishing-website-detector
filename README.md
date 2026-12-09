@@ -26,3 +26,12 @@ AI tho Phishing Websites ni detect chese Web App. Fake links ni pattukuni, Safe 
 git clone https://github.com/jagan604/phishing-website-detector.git
 
 pip install flask pandas scikit-learn
+
+py train.py
+
+py app.py
+
+http://127.0.0.1:5000
+
+http://paypa1-login-free-prize.com
+
